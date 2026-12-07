@@ -8,7 +8,6 @@ public class Student {
         System.out.println("My Course is: " + course);
         System.out.println("My Roll Number is: " + rollno);
         System.out.println("Thanks for using my application");
-        System.out.println("POLL SCM MECHANISM");
-        System.out.println("JENKINS-WEBHOOk MECHANISM");
+        
     }
 }
